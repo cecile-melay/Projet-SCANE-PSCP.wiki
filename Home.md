@@ -22,7 +22,7 @@ Un administrateur permettra au service des publics de la Villa Arson qui invente
 
 * Le back-office pourra-t-il créer une application distincte par lieux touristique ?
 
-## Quel notre implication dans le projet SCANE/PSCP
+## Quel notre implication dans le projet SCANE/PSCP ?
 
 Notre implication se situe aux prémices du projet.
 
