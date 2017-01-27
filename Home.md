@@ -27,7 +27,7 @@ Un administrateur permettra au service des publics de la Villa Arson qui invente
 Notre implication se situe aux prémices du projet.
 
 ### Création d’une architecture déclinable pour toutes les applications de parcours
-//Nous devons créer un template d’architecture d’applications déclinables pour chaque lieux auquel on associe un parcours. Cette architecture devra faciliter l’ajout de plusieurs modules différents sur le parcours et
+Nous devons créer un template d’architecture d’applications déclinables pour chaque lieux auquel on associe un parcours. Cette architecture devra faciliter l’ajout de plusieurs modules différents sur le parcours et
 
 * Défis : l’application devra être au mieux développée sur la base d’un framework hybrid et utiliser les capteurs accéléromètres et GPS du téléphone
 
