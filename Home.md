@@ -10,4 +10,4 @@ Les détails du projet sont accessibles vers le site web :
 
 > > > > ____Identifiant et Mot de passe demandé____
 
-___[Projet SCANE / PSCP](163.172.41.172/SCANE/)
+___[Projet SCANE / PSCP](../163.172.41.172/SCANE/)
