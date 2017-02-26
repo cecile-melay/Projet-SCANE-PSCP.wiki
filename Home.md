@@ -8,6 +8,6 @@
 Projet dans le cadre du Master 1 MIAGE à l'université Nice-Sophia-Antipolis en collaboration avec la Villa Arson.
 Les détails du projet sont accessibles vers le site web : 
 
-(Identifiant et Mot de passe demandé)
+> > > > ____Identifiant et Mot de passe demandé____
 
-[Projet SCANE / PSCP](163.172.41.172/SCANE/)
+___[Projet SCANE / PSCP](163.172.41.172/SCANE/)
