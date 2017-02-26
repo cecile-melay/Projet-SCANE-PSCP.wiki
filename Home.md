@@ -13,8 +13,7 @@ Les détails du projet sont accessibles vers le site web :
 
 
 
- ____Identifiant et Mot de passe demandé____
-
+_Identifiant et Mot de passe demandé_
 
 
 
