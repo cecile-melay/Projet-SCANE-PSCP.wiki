@@ -5,7 +5,7 @@
 
 ## Description
 
-Projet dans le cadre du Master 1 MIAGE à l'université Nice-Sophia-Antipolis en collaboration avec la Villa Arson.
+Le projet se déroule dans le cadre du Master 1 MIAGE à l'université Nice-Sophia-Antipolis en collaboration avec la Villa Arson.
 Les détails du projet sont accessibles vers le site web : 
 
 > > > > ____Identifiant et Mot de passe demandé____
