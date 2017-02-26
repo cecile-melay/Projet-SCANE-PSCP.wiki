@@ -2,6 +2,7 @@
 
 > Système de Conception d’Aménagements Numériques d’Environnements / Parcours Santé, Culture, Patrimoine
 
+***
 
 ## Description
 
@@ -10,17 +11,14 @@ Les détails du projet sont accessibles vers le site web :
 
 
 
-> > > > ____Identifiant et Mot de passe demandé____
+ ____Identifiant et Mot de passe demandé____
 
 
 
 
-***
+
+
 [Projet SCANE / PSCP](http://163.172.41.172/SCANE/)
-***
 
-***
 
-***
 
-***
