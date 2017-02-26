@@ -1,8 +1,4 @@
-# Projet SCANE/PSCP
-
 > Système de Conception d’Aménagements Numériques d’Environnements / Parcours Santé, Culture, Patrimoine
-
-
 
 ## Description
 
